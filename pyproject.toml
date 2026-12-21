@@ -1,0 +1,23 @@
+[project]
+name = "lucyvsthemachine"
+version = "0.1.0"
+description = "My Existential Nightmare"
+authors = [
+    {name = "Lucy Awrey",email = "35198881+lucyawrey@users.noreply.github.com"}
+]
+requires-python = ">=3.10,<4.0"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pelican[markdown] (>=4.12.0,<5.0.0)",
+    "tzdata (>=2026.6,<2027.0)",
+    "toml-cli (>=0.8.2,<0.9.0)"
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
